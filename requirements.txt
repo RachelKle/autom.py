@@ -1,0 +1,23 @@
+# Dependencias del Framework de Automatización
+
+# Selenium - Para automatización web
+selenium>=4.15.0
+
+# Pytest - Framework de testing
+pytest>=7.4.0
+pytest-xdist>=3.3.1
+pytest-repeat>=0.9.1
+pytest-timeout>=2.1.0
+
+# Logging y reporte
+pytest-html>=3.2.0
+colorama>=0.4.6
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Linting y formato (opcional pero recomendado)
+pylint>=2.17.0
+black>=23.7.0
+flake8>=6.0.0

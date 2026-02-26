@@ -1,0 +1,57 @@
+# Git ignore file
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Entorno virtual
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+logs/
+screenshots/
+reports/
+
+# Configuración local
+.env
+.env.local
+pytest.ini.local
+
+# Base de datos
+*.db
+*.sqlite
+
+# Archivos del SO
+Thumbs.db
+*.log
