@@ -252,7 +252,7 @@ def test_ejemplo(self):
 
 ## 👤 Autor
 
-Framework creado para portfolio profesional de QA Automation
+Framework creado para portfolio profesional de QA Automation Raquel Klepache
 
 ## 📄 Licencia
 
